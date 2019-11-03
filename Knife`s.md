@@ -1,8 +1,8 @@
 # Knifes in Vanilla++
 
 Available in rarity:
-* [Slime](https://github.com/RiserDev/Vanilla-/wiki/Knife%60s#slime-knife)
-* Gold
+* [Slime](#slime-knife)
+* [Gold](#gold-knife)
 * Skull
 * Obsidian
 * HellFire
@@ -12,4 +12,11 @@ Available in rarity:
 ## Slime Knife
 It`s a first knife!
 
+**Recipe:** 10x _Slime,_ 5x _Wood_
+
 _**Damage: 3**_
+
+## Gold Knife
+`in development`
+
+_**Damage: 9**_
